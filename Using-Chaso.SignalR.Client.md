@@ -2,7 +2,7 @@ First you need install this package from nuget as:
 ```
 Install-Package Chaso.SignalR.Client -Version 1.0.0
 ```
-Importe the namespce `using Chaso.SignalR.Client;`
+Import the namespace `using Chaso.SignalR.Client;`
 
 Create an instance of `SignalRClient<T>`, remember to create a new model to return messages from SignalR Server.
 
